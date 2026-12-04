@@ -6,9 +6,9 @@
 
 <br/><br/>
 
-<img src="./solar-system.svg" alt="Solar system of @M-Usaid1" width="100%" />
+<img src="https://www.gitskins.com/api/section/solar-orbits?username=m-usaid1&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F204620242%3Fu%3D64d867fbced2e14d84ac4b858f3c8eb56f081b1d%26v%3D4&mode=dark&v=2026-11-11&pv=hpgbQI6ou-ExGxIf" />
 
-<sub><em>I am the sun; my languages are the planets and my projects their moons.</em></sub>
+
 
 </div>
 
